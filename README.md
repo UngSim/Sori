@@ -1,2 +1,2 @@
 # Sori
-chatbot(for lonely IT major geeks)
+chatbot(for lonely IT friends)
